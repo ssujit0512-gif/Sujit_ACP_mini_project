@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ssujit/Documents/GitHub/Sujit_ACP_mini_project/2D_graphics_Generator'
+relocations:     []
+...
